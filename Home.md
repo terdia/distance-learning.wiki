@@ -1,8 +1,8 @@
 # Welcome to the distance-learning wiki! 
 
-# PHP Distance learning System by Terry Osayawe - 2014 
+## PHP Distance learning System by Terry Osayawe - 2014 
 
-#Installation Guide
+##Installation Guide
 In other to run the successfully run the system on your local machine the following steps must be followed carefully:
 
 Step 1: Download and Install Wamp Server – you may refer to this link for the required steps to download and install Wamp server https://youtu.be/b70Blo6YyZs
@@ -37,7 +37,7 @@ Step 8: Viewing the system – type http://localhost/distance_learning/ in your 
 
 You many use the following data to access existing accounts
 
-#STUDENT ACCOUNT:
+###STUDENT ACCOUNT:
 For student click on “Student Login” and enter the following:
  
 Username: joy@yahoo.com	
@@ -45,17 +45,17 @@ Password: testing
 
 For admin and Lecturer account click on “staff login” in the footer of the page
  
-#ADMIN ACCOUNT:
+###ADMIN ACCOUNT:
 Username – terrymarcy2000@yahoo.com
 Password – 17-May-1983
 
-LECTURER ACCOUNT:
+###LECTURER ACCOUNT:
 Username – riyaz@ftms.edu.my 
 Password - testing
 
 If you encounter any difficulties please email terrymarcy2000@yahoo.com 
 
-#FEATURES
+###FEATURES
 1.		User authentication -	The system must ensure that only authenticated users  have access to sensitive information using “Secure Hash Algorithm (SHA)” and verification code
 2.		Password Management	- The system must allow registered members change or retrieve lost password
 3.		Sign up mechanism	- The system should allow the registration of students and lecturers for online access.
