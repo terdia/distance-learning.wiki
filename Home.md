@@ -54,7 +54,7 @@ LECTURER ACCOUNT:
 Username – riyaz@ftms.edu.my 
 Password - testing
 
-If you encounter any difficulties please email terrymarcy20002yahoo.com 
+If you encounter any difficulties please email terrymarcy2000yahoo.com 
 
 #FEATURES
 1.		User authentication -	The system must ensure that only authenticated users  have access to sensitive information using “Secure Hash Algorithm (SHA)” and verification code
