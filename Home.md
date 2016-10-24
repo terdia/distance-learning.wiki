@@ -19,9 +19,8 @@ Step 6: The next step is to install the database, to do that Open your web brows
     
     1)	Click on import  
     
-    2)	Click on browse and navigate to the folder named “project – u1061882”, open it you will see another folder name “Database” open it and select the file “project.sql”  
-    
-    Click Go  
+    2)	Click on browse and navigate to the folder named “project – u1061882”, open it you will 
+see another folder name “Database” open it and select the file “project.sql”  Click Go  
 
 Step 7: Configure database connection string – navigate to the folder “distance_learning” which was copied to “www” folder inside “Wamp” folder in your C: drive. 
 C:\wamp\www\distance_learning\connection
