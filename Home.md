@@ -5,7 +5,7 @@
 #Installation Guide
 In other to run the successfully run the system on your local machine the following steps must be followed carefully:
 
-Step 1: Download and Install Wamp Server – you may refer to this link for the required steps to download and install Wamp server http://www.slideshare.net/triniwiz/wamp-20949805 
+Step 1: Download and Install Wamp Server – you may refer to this link for the required steps to download and install Wamp server https://youtu.be/b70Blo6YyZs
 
 Step 2: Open the folder name “System” inside the “project – u1061882” folder, you will see a zip file name “distance_learning.zip” copy it to your desktop.
 
@@ -54,7 +54,7 @@ LECTURER ACCOUNT:
 Username – riyaz@ftms.edu.my 
 Password - testing
 
-If you encounter any difficulties please email terrymarcy2000yahoo.com 
+If you encounter any difficulties please email terrymarcy2000@yahoo.com 
 
 #FEATURES
 1.		User authentication -	The system must ensure that only authenticated users  have access to sensitive information using “Secure Hash Algorithm (SHA)” and verification code
